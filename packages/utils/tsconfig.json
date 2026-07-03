@@ -1,0 +1,23 @@
+{
+  "extends": "../../tsconfig.base.json", // 继承 Nx 根目录的基础配置
+  "compilerOptions": {
+    "rootDir": "./src",
+    "outDir": "./dist",
+    "declaration": true,
+    "declarationDir": "./dist",
+    "composite": true,   
+    "module": "esnext", 
+    "moduleResolution": "bundler",
+    "target": "ES2018", 
+    "allowJs": true,
+    "types": ["node", "jest"],
+    "lib": ["ES2018", "DOM", "DOM.Iterable"]
+  },
+  "include": ["src/**/*.ts"],
+  "exclude": [
+    "node_modules", 
+    "dist", 
+    "**/*.test.ts",
+    "rollup.config.js"
+  ]
+}

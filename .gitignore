@@ -1,0 +1,11 @@
+node_modules
+dist
+.nx
+*.logs
+.DS_Store
+.rollup.cache
+
+
+.nx/cache
+.nx/workspace-data
+.nx/migrate-runs
