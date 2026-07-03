@@ -11,7 +11,8 @@
     "target": "ES2018", 
     "allowJs": true,
     "types": ["node", "jest"],
-    "lib": ["ES2018", "DOM", "DOM.Iterable"]
+    "lib": ["ES2018", "DOM", "DOM.Iterable"],
+    "importHelpers": true
   },
   "include": ["src/**/*.ts"],
   "exclude": [
